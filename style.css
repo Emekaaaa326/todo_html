@@ -11,7 +11,6 @@ ul li {
     cursor: pointer;
     position: relative;
     padding: 12px 8px 12px 40px;
-    border: 1px solid red;
     background: #eee;
     font-size: 18px;
     transition: 0.2s;
@@ -78,13 +77,14 @@ ul li.checked ::before{
 }
 
 input {
-  margin: 0;
+  margin: 0 0 10px 0;
   border: none;
   border-radius: 0;
   width: 85%;
   padding: 10px;
   /* float: left; */
   font-size: 16px;
+  background-color: #f3f3f3;
 }
 
 
